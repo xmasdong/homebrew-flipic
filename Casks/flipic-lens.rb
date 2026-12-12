@@ -1,6 +1,6 @@
 cask "flipic-lens" do
-  version "1.0.84"
-  sha256 "5f5c2b86b18f96825a1e5d4535b54284f9bdd87719c44ae08a088f61a34ba39f"
+  version "1.0.85"
+  sha256 "ba911323ba4e97dfb622d1fd19a418b78f5d7230b4d3453277a7885413ded72e"
 
   url "https://github.com/xmasdong/flipic/releases/download/v#{version}/Flipic.dmg"
   name "Flipic Lens"
