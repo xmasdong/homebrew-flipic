@@ -1,6 +1,6 @@
 cask "flipic-lens" do
-  version "1.0.89"
-  sha256 "8ff2628287cc11f7c9b84d1cbfdf287b817f051ac2b903f7dc2515c6c48b797a"
+  version "1.0.90"
+  sha256 "8d92e7a00214eedef48e56355e6f9e0f70444bae27d418fa0a3f4f2b1f857035"
 
   url "https://github.com/xmasdong/flipic/releases/download/v#{version}/Flipic.dmg"
   name "Flipic Lens"
@@ -13,7 +13,7 @@ cask "flipic-lens" do
   end
 
   auto_updates true
-  depends_on macos: :ventura
+  depends_on macos: ">= :monterey"
 
   app "Flipic Lens.app"
 
